@@ -66,8 +66,8 @@
     <project
         name="rk3576-base"
 	path="./"
-        remote="rk3562-base"
-        revision="evb6208" />
+        remote="rk3576-base"
+        revision="purple-pi-oh2" />
     <project
         name="buildroot"
 	path="buildroot"
