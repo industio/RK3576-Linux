@@ -115,11 +115,6 @@
         remote="ubuntu"
         revision="ubuntu22-purple-pi-oh2" />
     <project
-        name="ubuntu"
-        path="ubuntu"
-        remote="ubuntu"
-        revision="ubuntu22-purple-pi-oh2" />
-    <project
         name="debian"
         path="debian"
         remote="debian"
