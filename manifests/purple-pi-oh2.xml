@@ -37,6 +37,12 @@
     <remote
         name="rkaiq"
         fetch="https://github.com/industio" />
+    <remote
+        name="ubuntu"
+        fetch="https://github.com/industio" />
+    <remote
+        name="debian"
+        fetch="https://github.com/industio" />
   
     <!--
     default: 默认配置
@@ -101,6 +107,21 @@
     <project
         name="rkaiq"
         path="external/camera_engine_rkaiq"
-        remote="rkaiq"
+	remote="rkaiq"
         revision="rkaiq-6.1-rk3576" />
+    <project
+        name="ubuntu"
+        path="ubuntu"
+        remote="ubuntu"
+        revision="ubuntu22-purple-pi-oh2" />
+    <project
+        name="ubuntu"
+        path="ubuntu"
+        remote="ubuntu"
+        revision="ubuntu22-purple-pi-oh2" />
+    <project
+        name="debian"
+        path="debian"
+        remote="debian"
+        revision="debian12-purple-pi-oh2" />
 </manifest>
